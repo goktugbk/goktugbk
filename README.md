@@ -1,6 +1,6 @@
 # Göktuğ Berke Karataş
 
-Computer engineering, graduating October 2026. I work on computer vision — mostly image
+Computer engineering graduate (Kütahya Dumlupınar University, 2026). I work on computer vision — mostly image
 classification and retrieval, and the data plumbing that decides whether either one works.
 
 Looking for a junior machine learning / AI engineering role.
